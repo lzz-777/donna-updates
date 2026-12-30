@@ -1,9 +1,57 @@
-# Donna para Windows
+# Donna
 
-[Baixar Donna 1.4.68](https://github.com/lzz-777/donna-updates/releases/download/v1.4.68/Donna-Setup-v1.4.68.exe)
+Assistente pessoal para Windows, em português. Conversa por voz e texto, mexe no computador quando você pede, lembra do que importa e fica à mão numa barra no topo da tela, a **Ilha**.
 
-Assistente pessoal com voz, texto, memória, rotinas e integração com Hermes e Discord.
+![A esfera da Donna, e ela virando um gato e um foguete](esfera.webp)
 
-Esta versão abre o Redid Elo como roteador (sem voltar ao 9Router), mantém a conexão entre os PCs mesmo quando a rede falha na hora de renovar a sessão e, se a conexão for perdida, explica como reconectar com um código.
+[![Versão atual](https://img.shields.io/github/v/release/lzz-777/donna-updates?label=vers%C3%A3o%20atual)](https://github.com/lzz-777/donna-updates/releases/latest)
 
-Chaves, memórias, nomes de dispositivos e configurações pessoais não são distribuídos no instalador. Atualize cada computador quando desejar receber a correção.
+## Baixar
+
+| Aparelho | Onde | Arquivo |
+|---|---|---|
+| **Windows** 10 ou 11, 64 bits | [**Versão mais recente**](https://github.com/lzz-777/donna-updates/releases/latest) | `Donna-Setup-vX.Y.Z.exe`, cerca de 830 MB |
+| **Android** 8 ou mais novo | [Donna para Android 0.9.7](https://github.com/lzz-777/donna-updates/releases/tag/android-v0.9.7) | `Donna-Android.apk` |
+| **iPhone** com iOS 16.4 ou mais novo | [Donna para iPhone 0.5.10](https://github.com/lzz-777/donna-updates/releases/tag/ios-v0.5.10) | `Donna-iOS.ipa`, pelo SideStore, AltStore ou Sideloadly |
+
+No Windows, baixe só o `Donna-Setup`. Os arquivos `Donna-win64.zip` são da atualização automática.
+
+O app do iPhone passa nos testes automáticos, mas ainda não foi testado num iPhone de verdade.
+
+## Instalar no Windows
+
+1. Abra o `Donna-Setup` e siga as telas. Não precisa de senha de administrador. Depois de instalada, ela ocupa cerca de 1,5 GB.
+2. O guia do primeiro uso pede os nomes, a voz, a sua conta de IA e o que ela pode fazer no computador.
+3. A conta pode ser do ChatGPT, do Claude, do Gemini e de outros. Valem o plano e os limites dela. Para trocar depois, abra **Contas de IA**.
+
+**O Windows mostrou um aviso?** O instalador ainda não tem assinatura digital, então o Windows pode dizer que não conhece o programa. Confira se o arquivo veio desta página antes de continuar. O código SHA-256 de cada arquivo aparece ao lado dele, na página da versão.
+
+**Atualizar:** Configurações → Sistema, ou "Atualizar agora" no ícone perto do relógio. Seus dados e escolhas são mantidos.
+
+**Fechar:** esconder a janela não encerra a Donna. Para encerrar, use **Sair** no ícone perto do relógio.
+
+## O que ela faz
+
+- **Conversa** por voz ou texto, e atende pelo nome que você escolher.
+- **Mexe no computador:** olha a tela, clica, digita, abre programas e cuida de arquivos.
+- **Trabalha em chats** separados, um por serviço, com cada passo à vista.
+- **Vigia para você** e-mail, página, preço ou pasta. Nada é enviado sem você ver.
+- **Ilha** com WhatsApp, música, timers, clima, notícias e estado do PC.
+- **WhatsApp:** lê, avisa e responde, digitando ou por voz.
+- **Lembra** de fatos e preferências, com conversa privada quando você quiser.
+- **Lembretes, alarmes e rotinas.**
+- **Cria imagens** e pesquisa na internet.
+- **No celular,** conversa e manda pedidos para o computador, que faz e responde por escrito.
+
+## Seus dados
+
+- Memórias, conversas, chaves e configurações ficam no seu computador. Não vão no instalador nem nas atualizações.
+- O que você fala ou escreve vai para o serviço de IA que você escolheu. A transcrição pode ser feita no próprio computador ou pela internet, com uma chave sua.
+- As vozes neurais são feitas na internet: o texto da resposta vai para o serviço da voz. Há vozes que funcionam só no computador.
+- Se você ligar dois aparelhos, memórias, preferências, rotinas e pedidos passam pela nuvem da Donna. As chaves, nunca.
+
+## Novidades
+
+O que mudou em cada versão está na [página de versões](https://github.com/lzz-777/donna-updates/releases). As de Android e iPhone aparecem como "Pre-release" porque o "Latest" é sempre o do Windows.
+
+Este repositório guarda só os programas prontos. O código-fonte é privado.
