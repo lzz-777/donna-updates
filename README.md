@@ -39,7 +39,9 @@ O app do iPhone passa nos testes automáticos, mas ainda não foi testado num iP
 - **Ilha** com WhatsApp, música, timers, clima, notícias e estado do PC.
 - **WhatsApp:** lê, avisa e responde, digitando ou por voz.
 - **Lembra** de fatos e preferências, com conversa privada quando você quiser.
-- **Lembretes, alarmes e rotinas.**
+- **Agenda** com mês, semana e lembretes que avisam na hora; junta a do iPhone, a do Google e a do Outlook.
+- **Casa:** acha e controla luzes, tomadas, TVs e caixas de som da sua rede, e aparece no app Casa do iPhone. Testada com aparelhos simulados.
+- **Alarmes e rotinas.**
 - **Cria imagens** e pesquisa na internet.
 - **No celular,** conversa por voz ou texto, inclusive pelas contas de IA do computador, e manda pedidos que ele faz e responde por escrito.
 
