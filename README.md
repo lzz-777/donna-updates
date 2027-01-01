@@ -26,14 +26,14 @@ O app do iPhone passa nos testes automáticos, mas ainda não foi testado num iP
 
 **O Windows mostrou um aviso?** O instalador ainda não tem assinatura digital, então o Windows pode dizer que não conhece o programa. Confira se o arquivo veio desta página antes de continuar. O código SHA-256 de cada arquivo aparece ao lado dele, na página da versão.
 
-**Atualizar:** Configurações → Sistema, ou "Atualizar agora" no ícone perto do relógio. Seus dados e escolhas são mantidos.
+**Atualizar:** Configurações → Atualização e cópias, ou "Atualizar agora" no ícone perto do relógio. Seus dados e escolhas são mantidos.
 
 **Fechar:** esconder a janela não encerra a Donna. Para encerrar, use **Sair** no ícone perto do relógio.
 
 ## O que ela faz
 
 - **Conversa** por voz ou texto, e atende pelo nome que você escolher.
-- **Mexe no computador:** olha a tela, clica, digita, abre programas e cuida de arquivos.
+- **Mexe no computador:** olha a tela, clica com um cursor próprio que mostra cada passo, digita, abre programas e cuida de arquivos.
 - **Trabalha em chats** separados, um por serviço, com cada passo à vista.
 - **Vigia para você** e-mail, página, preço ou pasta. Nada é enviado sem você ver.
 - **Ilha** com WhatsApp, música, timers, clima, notícias e estado do PC.
@@ -41,7 +41,8 @@ O app do iPhone passa nos testes automáticos, mas ainda não foi testado num iP
 - **Lembra** de fatos e preferências, com conversa privada quando você quiser.
 - **Agenda** com mês, semana e lembretes que avisam na hora; junta a do iPhone, a do Google e a do Outlook.
 - **Casa:** acha e controla luzes, tomadas, TVs e caixas de som da sua rede, e aparece no app Casa do iPhone. Testada com aparelhos simulados.
-- **Alarmes e rotinas.**
+- **Rotinas:** vários passos de uma vez, por horário, pelo sol, por uma frase, por um aparelho, ao ligar o computador ou num botão.
+- **Ao vivo:** a tela principal mostra o que ela está fazendo e o resumo do seu dia.
 - **Cria imagens** e pesquisa na internet.
 - **No celular,** conversa por voz ou texto, inclusive pelas contas de IA do computador, e manda pedidos que ele faz e responde por escrito.
 
