@@ -11,8 +11,8 @@ Assistente pessoal para Windows, em português. Conversa por voz e texto, mexe n
 | Aparelho | Onde | Arquivo |
 |---|---|---|
 | **Windows** 10 ou 11, 64 bits | [**Versão mais recente**](https://github.com/lzz-777/donna-updates/releases/latest) | `Donna-Setup-vX.Y.Z.exe`, cerca de 830 MB |
-| **Android** 8 ou mais novo | [Donna para Android 0.10.1](https://github.com/lzz-777/donna-updates/releases/tag/android-v0.10.1) | `Donna-Android.apk` |
-| **iPhone** com iOS 16.4 ou mais novo | [Donna para iPhone 0.6.1](https://github.com/lzz-777/donna-updates/releases/tag/ios-v0.6.1) | `Donna-iOS.ipa`, pelo SideStore, AltStore ou Sideloadly |
+| **Android** 8 ou mais novo | [Donna para Android 0.10.2](https://github.com/lzz-777/donna-updates/releases/tag/android-v0.10.2) | `Donna-Android.apk` |
+| **iPhone** com iOS 16.4 ou mais novo | [Donna para iPhone 0.6.2](https://github.com/lzz-777/donna-updates/releases/tag/ios-v0.6.2) | `Donna-iOS.ipa`, pelo SideStore, AltStore ou Sideloadly |
 
 No Windows, baixe só o `Donna-Setup`. Os arquivos `Donna-win64.zip` são da atualização automática.
 
