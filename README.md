@@ -11,8 +11,8 @@ Assistente pessoal para Windows, em português. Conversa por voz e texto, mexe n
 | Aparelho | Onde | Arquivo |
 |---|---|---|
 | **Windows** 10 ou 11, 64 bits | [**Versão mais recente**](https://github.com/lzz-777/donna-updates/releases/latest) | `Donna-Setup-vX.Y.Z.exe`, cerca de 830 MB |
-| **Android** 8 ou mais novo | [Donna para Android 0.11.0](https://github.com/lzz-777/donna-updates/releases/tag/android-v0.11.0) | `Donna-Android.apk` |
-| **iPhone** com iOS 16.4 ou mais novo | [Donna para iPhone 0.7.0](https://github.com/lzz-777/donna-updates/releases/tag/ios-v0.7.0) | `Donna-iOS.ipa`, pelo SideStore, AltStore ou Sideloadly |
+| **Android** 8 ou mais novo | [Donna para Android 0.12.0](https://github.com/lzz-777/donna-updates/releases/tag/android-v0.12.0) | `Donna-Android.apk` |
+| **iPhone** com iOS 16.4 ou mais novo | [Donna para iPhone 0.8.0](https://github.com/lzz-777/donna-updates/releases/tag/ios-v0.8.0) | `Donna-iOS.ipa`, pelo SideStore, AltStore ou Sideloadly |
 
 No Windows, baixe só o `Donna-Setup`. Os arquivos `Donna-win64.zip` são da atualização automática.
 
@@ -52,6 +52,7 @@ O app do iPhone passa nos testes automáticos, mas ainda não foi testado num iP
 - O que você fala ou escreve vai para o serviço de IA que você escolheu. A transcrição pode ser feita no próprio computador ou pela internet, com uma chave sua.
 - As vozes neurais são feitas na internet: o texto da resposta vai para o serviço da voz. Há vozes que funcionam só no computador.
 - Se você ligar dois aparelhos, memórias, preferências, rotinas e pedidos passam pela nuvem da Donna. As chaves, nunca.
+- A Donna anota o que tem a melhorar (o que falhou, demorou ou ainda não faz, e ideias) e manda para quem a faz: só o tipo do problema, números e uma frase curta sobre ela, sem conta nem nome. **A conversa não vai.** Um aviso na tela conta isso antes do primeiro envio. Para ver, desligar ou apagar: no computador, Configurações → Desempenho; no celular, Ajustes → O que posso melhorar.
 
 ## Novidades
 
