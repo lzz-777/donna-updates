@@ -11,8 +11,8 @@ Assistente pessoal para Windows, em português. Conversa por voz e texto, mexe n
 | Aparelho | Onde | Arquivo |
 |---|---|---|
 | **Windows** 10 ou 11, 64 bits | [**Versão mais recente**](https://github.com/lzz-777/donna-updates/releases/latest) | `Donna-Setup-vX.Y.Z.exe`, cerca de 830 MB |
-| **Android** 8 ou mais novo | [Donna para Android 0.10.2](https://github.com/lzz-777/donna-updates/releases/tag/android-v0.10.2) | `Donna-Android.apk` |
-| **iPhone** com iOS 16.4 ou mais novo | [Donna para iPhone 0.6.2](https://github.com/lzz-777/donna-updates/releases/tag/ios-v0.6.2) | `Donna-iOS.ipa`, pelo SideStore, AltStore ou Sideloadly |
+| **Android** 8 ou mais novo | [Donna para Android 0.11.0](https://github.com/lzz-777/donna-updates/releases/tag/android-v0.11.0) | `Donna-Android.apk` |
+| **iPhone** com iOS 16.4 ou mais novo | [Donna para iPhone 0.7.0](https://github.com/lzz-777/donna-updates/releases/tag/ios-v0.7.0) | `Donna-iOS.ipa`, pelo SideStore, AltStore ou Sideloadly |
 
 No Windows, baixe só o `Donna-Setup`. Os arquivos `Donna-win64.zip` são da atualização automática.
 
@@ -44,7 +44,7 @@ O app do iPhone passa nos testes automáticos, mas ainda não foi testado num iP
 - **Rotinas:** vários passos de uma vez, por horário, pelo sol, por uma frase, por um aparelho, ao ligar o computador ou num botão.
 - **Ao vivo:** a tela principal mostra o que ela está fazendo e o resumo do seu dia.
 - **Cria imagens** e pesquisa na internet.
-- **No celular,** conversa por voz ou texto, inclusive pelas contas de IA do computador, e manda pedidos que ele faz e responde por escrito.
+- **No celular,** conversa por voz ou texto, inclusive pelas contas de IA do computador, e manda pedidos que ele faz e responde por escrito. Tem Agenda, Memória, Rotinas com hora e a tela Hoje, com os lembretes do celular e do computador na mesma lista.
 
 ## Seus dados
 
